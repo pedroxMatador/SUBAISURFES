@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Runner City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+
+    <!-- HUD -->
+    <div id="hud">
+      <div class="hud-box">
+        <span class="hud-label">PONTOS</span>
+        <span id="score">0</span>
+      </div>
+      <div class="hud-box">
+        <span class="hud-label">MOEDAS</span>
+        <span id="coins">0</span>
+      </div>
+    </div>
+
+    <!-- Indicadores de power-up ativo -->
+    <div id="powerup-status"></div>
+
+    <!-- Cena do jogo -->
+    <div id="game-scene">
+
+      <!-- Camadas de cidade (parallax) -->
+      <div id="sky"></div>
+      <div id="buildings-far"></div>
+      <div id="buildings-near"></div>
+      <div id="rails"></div>
+      <div id="ground"></div>
+
+      <!-- Personagem -->
+      <div id="player">
+        <div class="player-head"></div>
+        <div class="player-body"></div>
+        <div class="player-arm-l"></div>
+        <div class="player-arm-r"></div>
+        <div class="player-leg-l"></div>
+        <div class="player-leg-r"></div>
+        <div class="player-jetpack"></div>
+        <div class="player-skate"></div>
+      </div>
+
+      <!-- Pista de spawn dos elementos -->
+      <div id="track"></div>
+
+    </div>
+
+    <!-- Tela inicial -->
+    <div id="start-screen" class="overlay">
+      <h1>RUNNER <span>CITY</span></h1>
+      <p>Fuja pelos trilhos da cidade!</p>
+      <div class="controls-info">
+        <p>⬆ / W / Espaço — Saltar</p>
+        <p>⬇ / S — Agachar / Rolar</p>
+        <p>⬅ / A — Esquerda</p>
+        <p>➡ / D — Direita</p>
+      </div>
+      <button id="start-btn">JOGAR</button>
+    </div>
+
+    <!-- Tela de game over -->
+    <div id="game-over-screen" class="overlay hidden">
+      <h1>VOCÊ <span>CAIU!</span></h1>
+      <div class="final-stats">
+        <p>Pontuação: <span id="final-score">0</span></p>
+        <p>Moedas coletadas: <span id="final-coins">0</span></p>
+      </div>
+      <button id="restart-btn">JOGAR DE NOVO</button>
+    </div>
+
+    <!-- Controles touch (mobile) -->
+    <div id="touch-controls">
+      <button id="btn-left" class="touch-btn">⬅</button>
+      <button id="btn-up" class="touch-btn">⬆</button>
+      <button id="btn-down" class="touch-btn">⬇</button>
+      <button id="btn-right" class="touch-btn">➡</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
